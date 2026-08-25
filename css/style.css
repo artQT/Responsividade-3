@@ -4,6 +4,7 @@
 :root{
     --text-font: "Plus Jakarta Sans", sans-serif;
     --paragraf-font: "Newsreader", serif;
+    --align-main: 0 1.5rem;
     --background-color-main: #FCF9F8;
     --background-color-second: #F5F3F3;
     --background-color-footer: #EAE8E7;
@@ -18,6 +19,7 @@
 
 body{
     background-color: var(--background-color-main);
+    box-sizing: border-box;
 }
 
 .text{
@@ -80,7 +82,7 @@ hr{
 #presentation{
     display: flex;
     flex-direction: column;
-    padding: 0 1.5rem;
+    padding: var(--align-main);
 }
 
 #presentation-img{
@@ -150,10 +152,100 @@ hr{
 
 #service{
     background-color: var(--background-color-second);
-    padding: 5rem 0;
+    padding: 5rem 1.5rem;
     margin-bottom: 5rem;
 }
 
 #service h1{
+    font-size: 2.25rem;
+    letter-spacing: -0.36px;
+
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#service h2{
+    font-size: 1rem;
+    text-align: center;
+
+    padding-bottom: 3rem;
+}
+
+#cards{
+    display: flex;
+    flex-direction: column;
+}
+
+#cards div p{
+    font-size: 1.125rem;
+    line-height: 1.875;
+
+    margin-bottom: 2rem;
+}
+
+#cards div a{
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+#card-checkup{
+    background-color: var(--background-color-main);
+    margin-bottom: 1.5rem;
+    padding: 2rem;
+    border-radius: 1.75rem;
+
+    text-align: center;
+}
+
+#card-checkup img{
+    margin-bottom: 0.5rem;
+}
+
+#card-checkup h1{
+    font-size: 1.5rem;
+}
+
+#card-cirurgia{
+    background-color: var(--background-color-main);
+    margin-bottom: 1.5rem;
+    padding: 2rem;
+    border-radius: 1.75rem;
     
+    text-align: center;
+}
+
+#card-cirurgia img{
+    margin-bottom: 0.5rem;
+}
+
+#card-cirurgia h1{
+    font-size: 1.5rem;
+}
+
+#card-vacina{
+    background-color: var(--background-color-main);
+    padding: 2rem;
+    border-radius: 0.75rem;
+    
+    text-align: center;
+}
+
+#card-vacina img{
+    margin-bottom: 0.5rem;
+}
+
+#card-vacina h1{
+    font-size: 1.5rem;
+}
+
+#info{
+    display: flex;
+    flex-direction: column;
+
+    padding: var(--align-main);
+}
+
+#info-img{
+    border-radius: 0.75rem;
+
 }
